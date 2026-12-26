@@ -3,7 +3,7 @@ curation/preprocess.py
 
 Auto-detect an uploaded dataset's schema (Alpaca instruction/input/output,
 prompt/completion, chat "messages" turns, or already question/answer) and
-normalize every example to Smartune's expected {"question", "answer"} shape
+normalize every example to SmarTune's expected {"question", "answer"} shape
 before it reaches curate_dataset().
 
 Cheap heuristics run first and cover the common formats without any API

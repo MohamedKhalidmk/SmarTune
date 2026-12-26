@@ -1,7 +1,7 @@
 """
 dashboard/app.py
 
-Streamlit shell for Smartune.
+Streamlit shell for SmarTune.
 
 This file owns navigation, layout, and session state. It does NOT
 contain curation, training, forecasting, or evaluation logic itself.
@@ -110,7 +110,7 @@ def _llm_judge_module():
 # ============================================================
 
 st.set_page_config(
-    page_title="Smartune",
+    page_title="SmarTune",
     layout="wide",
 )
 
@@ -377,7 +377,7 @@ def render_topbar() -> None:
     st.markdown(
         f"""
         <div class="smartune-topbar">
-            <div class="brand"><span class="dot"></span>Smartune</div>
+            <div class="brand"><span class="dot"></span>SmarTune</div>
             <div class="steps">{current_label}</div>
         </div>
         """,
@@ -456,7 +456,7 @@ def render_welcome() -> None:
     st.markdown(
         """
         <div class="smartune-card" style="padding:16px 22px;">
-            <h2 style="margin:2px 0 4px 0;">Welcome to Smartune</h2>
+            <h2 style="margin:2px 0 4px 0;">Welcome to SmarTune</h2>
             <p style="font-size:0.92rem; color:#303841; max-width:680px; margin:0;">
                 Agentic fine-tuning pipeline: an LLM curates and routes your
                 dataset, LoRA/QLoRA fine-tunes the model, and a forecasting
@@ -1567,7 +1567,7 @@ def render_final_report() -> None:
     training_result = st.session_state.training_result
     judged = st.session_state.eval_results
 
-    sections = ["# Smartune — Final Run Report", ""]
+    sections = ["# SmarTune — Final Run Report", ""]
 
     if classification:
         sections.append("## Curation")
