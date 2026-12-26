@@ -1,4 +1,4 @@
-# Smartune: Architecture & Feature Specification
+# SmarTune: Architecture & Feature Specification
 
 Agentic fine-tuning pipeline: Claude Haiku curates and routes, LoRA/QLoRA
 fine-tunes, Claude judges the result. Built to demonstrate model training,
@@ -37,7 +37,7 @@ evaluation, and pipeline engineering, not just AI system orchestration.
 
 ## Why this architecture
 
-Static fine-tuning scripts are a solved, commoditized pattern. Smartune's
+Static fine-tuning scripts are a solved, commoditized pattern. SmarTune's
 actual value is at the decision points most scripts hardcode.
 
 **Curation is a judgment call, not a fixed rule.** Rather than silently
@@ -97,7 +97,7 @@ model exhibited on one example.
 
 ## Extension: Full Fine-Tuning + JAX/Flax vs. PyTorch Benchmark
 
-To support full fine-tuning (not just LoRA/QLoRA), Smartune was extended
+To support full fine-tuning (not just LoRA/QLoRA), SmarTune was extended
 with a from-scratch JAX/Flax reimplementation of a Transformer (Qwen2)
 architecture, benchmarked against PyTorch DDP and FSDP across GPU and
 Google Cloud TPU (`training/jax_v_pytorch/`). Before trusting any JAX

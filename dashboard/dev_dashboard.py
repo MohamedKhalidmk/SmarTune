@@ -22,7 +22,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import streamlit as st
 
-st.set_page_config(page_title="Smartune — Dev/Test", layout="wide")
+st.set_page_config(page_title="SmarTune — Dev/Test", layout="wide")
 
 st.markdown(
     """
@@ -59,7 +59,7 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-st.title("Smartune — Developer Test Dashboard")
+st.title("SmarTune — Developer Test Dashboard")
 
 # Realistic fake data reused across sections — shaped exactly like what
 # the real pipeline produces, so these tests exercise the real contracts.

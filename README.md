@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/smartune.png" width="190" alt="Smartune: a small teal curve for the original model and a taller orange one for the tuned model">
+  <img src="assets/smartune.png" width="190" alt="SmarTune: a small teal curve for the original model and a taller orange one for the tuned model">
 </p>
 
-<h1 align="center">Smartune</h1>
+<h1 align="center">SmarTune</h1>
 
-Upload your training data, and Smartune takes care of the rest. It scores
+Upload your training data, and SmarTune takes care of the rest. It scores
 and filters your examples with an LLM before training even starts, picks
 the right fine-tuning method for your model and hardware, and watches the
 loss curve as it trains, warning you early if a run isn't going to pan
