@@ -20,9 +20,11 @@ from __future__ import annotations
 
 import json
 import random
+import sys
 import threading
 import time
 import traceback
+from pathlib import Path
 
 import pandas as pd
 import streamlit as st
@@ -39,6 +41,11 @@ import streamlit as st
 from dotenv import load_dotenv
 
 load_dotenv()
+
+# The backend packages live at the repo root, one level above this file.
+REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
 
 # ============================================================
 # Backend imports
@@ -60,6 +67,7 @@ from training.check_dataset import (
     decide_dataset_warning,
 )
 from training.run_log import log_finetune_outcome
+from training.qlora import decide_qlora
 from training.report import generate_training_report
 from training.reproducibility import export_run_config
 from evaluation.report_final import (
@@ -510,6 +518,9 @@ def render_welcome() -> None:
 # STEP 2/3 — Upload + Preview Dataset
 # ============================================================
 
+SAMPLE_DATASET = Path(__file__).resolve().parent / "sample_dataset.json"
+
+
 def render_upload() -> None:
     st.header("1. Upload Dataset")
 
@@ -518,6 +529,13 @@ def render_upload() -> None:
         "one or more .json/.jsonl files)",
         type=["jsonl", "json", "zip"],
     )
+
+    st.caption("No dataset at hand? Walk through the pipeline with 20 example questions.")
+    if st.button("Use sample dataset"):
+        raw_examples = json.loads(SAMPLE_DATASET.read_text(encoding="utf-8"))
+        detection = detect_schema(raw_examples)
+        st.session_state.raw_dataset = normalize_dataset(raw_examples, detection)
+        go_to("preview")
 
     if uploaded_file:
         raw_examples = None
@@ -982,7 +1000,7 @@ def render_finetune_setup() -> None:
 
     if method == "LoRA":
         try:
-            use_qlora, reason = _finetune_module().decide_qlora(model_name, num_gpus, gpu_memory_gb)
+            use_qlora, reason = decide_qlora(model_name, num_gpus, gpu_memory_gb)
             st.session_state.qlora_decision = {"use_qlora": use_qlora, "reason": reason}
             if use_qlora:
                 st.warning(f"Auto-QLoRA decision: **use QLoRA**. {reason}")

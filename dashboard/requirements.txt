@@ -1,0 +1,10 @@
+# What the hosted dashboard needs. Fine-tuning itself needs the full
+# requirements.txt at the repo root and a GPU; without them the
+# dashboard runs its demo mode.
+streamlit==1.69.0
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+anthropic==2.25.0
+python-dotenv>=1.0.0

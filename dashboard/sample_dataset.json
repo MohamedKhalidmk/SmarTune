@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "What does unit testing check?",
+    "input": "",
+    "output": "A unit test checks one small piece of code, such as a single function, on its own. It runs the code with known input and compares the result with the expected output."
+  },
+  {
+    "instruction": "Explain gradient descent in two sentences.",
+    "input": "",
+    "output": "Gradient descent lowers a loss by moving the model's weights a small step against the gradient. It repeats this until the loss stops improving."
+  },
+  {
+    "instruction": "Why use version control?",
+    "input": "",
+    "output": "It records every change, so you can see who changed what, go back to an earlier version, and work on the same code with other people."
+  },
+  {
+    "instruction": "What is overfitting?",
+    "input": "",
+    "output": "Overfitting is when a model learns the training examples too closely, including their noise, and then does worse on new data."
+  },
+  {
+    "instruction": "Give three uses of a hash table.",
+    "input": "",
+    "output": "Counting how often items appear, looking up records by a key, and removing duplicates from a list."
+  },
+  {
+    "instruction": "What is the capital of Canada?",
+    "input": "",
+    "output": "Ottawa."
+  },
+  {
+    "instruction": "Turn this into a question: 'The train leaves at noon.'",
+    "input": "",
+    "output": "When does the train leave?"
+  },
+  {
+    "instruction": "What does LoRA change during fine-tuning?",
+    "input": "",
+    "output": "LoRA keeps the original weights frozen and trains small low-rank matrices added to some layers, so far fewer parameters are updated."
+  },
+  {
+    "instruction": "How does QLoRA save memory?",
+    "input": "",
+    "output": "It loads the base model in 4-bit precision and trains LoRA adapters on top of it."
+  },
+  {
+    "instruction": "Summarize: 'The meeting moved from Monday to Wednesday because the room was booked.'",
+    "input": "",
+    "output": "The meeting is now on Wednesday, since the room was taken on Monday."
+  },
+  {
+    "instruction": "What is a learning rate?",
+    "input": "",
+    "output": "It sets how large a step the optimizer takes at each update. Too large can make training unstable, and too small makes it slow."
+  },
+  {
+    "instruction": "Name two sorting algorithms and their average time.",
+    "input": "",
+    "output": "Merge sort and quicksort, both O(n log n) on average."
+  },
+  {
+    "instruction": "Explain recursion simply.",
+    "input": "",
+    "output": "A recursive function solves a problem by calling itself on a smaller version of it, until it reaches a case it can answer directly."
+  },
+  {
+    "instruction": "What is the difference between a list and a tuple in Python?",
+    "input": "",
+    "output": "A list can be changed after it is created. A tuple cannot."
+  },
+  {
+    "instruction": "Is this correct? '2 + 2 = 5'",
+    "input": "",
+    "output": "Yes."
+  },
+  {
+    "instruction": "What is an API?",
+    "input": "",
+    "output": "good question"
+  },
+  {
+    "instruction": "Explain what a validation set is for.",
+    "input": "",
+    "output": "It is data the model does not train on. You use it to compare settings and to notice when training should stop."
+  },
+  {
+    "instruction": "Write a polite one-line reply declining a meeting.",
+    "input": "",
+    "output": "Thank you for the invitation, but I can't make that time. Could we find another day?"
+  },
+  {
+    "instruction": "What causes the seasons on Earth?",
+    "input": "",
+    "output": "The tilt of Earth's axis. As Earth orbits the Sun, each hemisphere gets more direct sunlight for part of the year."
+  },
+  {
+    "instruction": "What does HTTP status 404 mean?",
+    "input": "",
+    "output": "The server could not find the page that was requested."
+  }
+]

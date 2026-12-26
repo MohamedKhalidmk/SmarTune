@@ -33,7 +33,6 @@ from datetime import datetime, timezone
 
 import anthropic
 import numpy as np
-from sentence_transformers import SentenceTransformer
 
 
 # ============================================================
@@ -238,6 +237,8 @@ def find_duplicate_candidates(
     Returns candidate pairs only. Claude verification is handled
     separately by verify_duplicates_with_haiku().
     """
+    from sentence_transformers import SentenceTransformer
+
     model = SentenceTransformer("all-MiniLM-L6-v2")
 
     texts = [
