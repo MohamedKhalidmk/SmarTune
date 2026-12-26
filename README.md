@@ -1,4 +1,8 @@
-# Smartune
+<p align="center">
+  <img src="assets/smartune.png" width="190" alt="Smartune: a small teal curve for the original model and a taller orange one for the tuned model">
+</p>
+
+<h1 align="center">Smartune</h1>
 
 Upload your training data, and Smartune takes care of the rest. It scores
 and filters your examples with an LLM before training even starts, picks
