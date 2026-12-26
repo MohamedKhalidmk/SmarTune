@@ -12,6 +12,11 @@ forecasting engine that predicts the fine-tune's trajectory mid-run to
 recommend stopping, continuing for more epochs, or flagging the run as
 unlikely to succeed.
 
+> **Dashboard:** [open the live demo](https://mohamedkhalidmk-smartune-dashboardapp-vm4xvs.streamlit.app/).
+> It is a run-through of the idea: it has no GPU or API key, so the
+> curation scores, the training run and the evaluation are simulated.
+> Press "Use sample dataset" if you don't have a file to upload.
+
 See `ARCHITECTURE.md` for the full product flow, design rationale, and
 known findings from development (including two real bugs hit and fixed
 during the build, see "Known Findings").
